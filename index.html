@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SpendPulse – Privacy Policy &amp; Support</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-nav"><a href="index.html">English</a> · <a href="pt/index.html">Português (PT)</a></nav>
+    <div class="card">
+      <h1>SpendPulse – Privacy Policy</h1>
+      <p><strong>Effective date:</strong> December 18, 2026 · <strong>Publisher:</strong> ART Apps</p>
+      <h2>1. 100% Local Processing</h2>
+      <p>SpendPulse – SaaS &amp; AI Subscription Radar runs entirely inside your browser. When you click to scan an open Gmail Web or Outlook Web tab — or drop local .eml, .txt, or .csv receipt files — SpendPulse parses subscription details locally on your device. Your emails, receipts, and subscription list are never uploaded to any backend server.</p>
+      <h2>2. Local Storage Only</h2>
+      <p>Tracked subscriptions and preferences (such as your default cancellation notice lead time) are stored exclusively in your browser's local extension storage (<code>chrome.storage.local</code>). You can clear all stored data at any time in 1 click.</p>
+      <h2>3. Payments &amp; Pro Licensing</h2>
+      <p>Optional Pro upgrades ($4.99/month or $39/year) are processed securely via ExtensionPay and Stripe. SpendPulse only checks your license status with <code>extensionpay.com</code> and never sees or stores payment card details.</p>
+      <h2>4. Optional Contact Form</h2>
+      <p>If you choose to submit a support message through the optional contact form, only the subject, message, and optional reply address you type are transmitted via Web3Forms (<code>api.web3forms.com</code>) solely to answer your request.</p>
+      <h2>5. Zero Analytics &amp; Zero Tracking</h2>
+      <p>SpendPulse contains no third-party analytics, no advertising SDKs, no cookies, and no tracking scripts.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact Support</h2>
+      <p>Have a question, bug report, or feature request? Send us a message directly below.</p>
+      <form id="contact-form">
+        <input id="f-website" class="hp" type="text" tabindex="-1" autocomplete="off">
+        <label for="f-subject">Subject</label>
+        <input id="f-subject" type="text" required>
+        <label for="f-reply">Your reply email (optional)</label>
+        <input id="f-reply" type="email">
+        <label for="f-message">Message</label>
+        <textarea id="f-message" rows="4" required></textarea>
+        <button id="form-submit" type="submit">Send Message</button>
+        <div id="form-status"></div>
+      </form>
+    </div>
+  </div>
+  <script src="site-config.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
